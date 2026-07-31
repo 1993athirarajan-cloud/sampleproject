@@ -1,0 +1,18 @@
+let age=25;
+console.log(age);
+age=30;
+console.log("after reassign"+age);
+//let age=35;
+//console.log(age);
+var name="anu";
+console.log(name);
+name="arun";
+console.log("after reassign"+name);
+var name="anju";
+console.log("after redeclare"+name);
+const country="india";
+console.log(country);
+//const country="oman";
+//console.log("after redeclare"+country);
+//country="egypt";
+//console.log("after reassign"+country);
